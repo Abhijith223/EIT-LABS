@@ -1,0 +1,104 @@
+site_name: Enterprise IT Administration Lab
+site_description: A reproducible, zero-cost enterprise IT course covering Active Directory, DNS, RDP, SSH, NTP and cross-platform identity management.
+site_author: Abhijith Vinoy
+site_url: https://USERNAME.github.io/eitalf-labs/
+
+repo_url: https://github.com/USERNAME/eitalf-labs
+repo_name: USERNAME/eitalf-labs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/USERNAME/eitalf-labs
+
+copyright: >
+  Enterprise IT Administration Lab &mdash; ICT3902C Capstone Project,
+  Singapore Institute of Technology.
+
+nav:
+  - Home: index.md
+  - Interactive portal: portal.md
+  - Lab architecture: architecture.md
+  - "Module 1 &middot; Virtualization":
+      - "Lesson 1": modules/m01/lesson.md
+      - "Lab 1": modules/m01/lab.md
+  - "Module 2 &middot; Networking":
+      - "Lesson 2": modules/m02/lesson.md
+      - "Lab 2": modules/m02/lab.md
+  - "Module 3 &middot; Active Directory":
+      - "Lesson 3": modules/m03/lesson.md
+      - "Lab 3": modules/m03/lab.md
+  - "Module 4 &middot; DNS":
+      - "Lesson 4": modules/m04/lesson.md
+      - "Lab 4": modules/m04/lab.md
+  - "Module 5 &middot; Remote Access":
+      - "Lesson 5": modules/m05/lesson.md
+      - "Lab 5": modules/m05/lab.md
+  - "Module 6 &middot; Domain Membership":
+      - "Lesson 6": modules/m06/lesson.md
+      - "Lab 6": modules/m06/lab.md
+  - "Module 7 &middot; Time and Kerberos":
+      - "Lesson 7": modules/m07/lesson.md
+      - "Lab 7": modules/m07/lab.md
+  - "Module 8 &middot; Linux Basics":
+      - "Lesson 8": modules/m08/lesson.md
+      - "Lab 8": modules/m08/lab.md
+  - "Module 9 &middot; SSH":
+      - "Lesson 9": modules/m09/lesson.md
+      - "Lab 9": modules/m09/lab.md
+  - "Module 10 &middot; Cross-Platform DNS":
+      - "Lesson 10": modules/m10/lesson.md
+      - "Lab 10": modules/m10/lab.md
+  - "Module 11 &middot; Linux Domain Auth":
+      - "Lesson 11": modules/m11/lesson.md
+      - "Lab 11": modules/m11/lab.md
+  - Troubleshooting: troubleshooting.md
